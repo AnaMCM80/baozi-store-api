@@ -1,0 +1,6 @@
+#FileLock
+#Thu Jul 30 15:59:12 BRT 2026
+hostName=192.168.200.102
+id=19fb4650fefe769ce5a64fadae6d20b0376f6a83d2b
+method=file
+server=192.168.200.102\:50800
